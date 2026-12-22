@@ -1,8 +1,13 @@
-<!-- Every picture here is generated: see scripts/. The city is redrawn daily by .github/workflows/city.yml. -->
+<!--
+Every picture here is generated: see scripts/. The city is redrawn daily by .github/workflows/city.yml.
+
+Keep the wide light source first. When a visitor forces the light theme, GitHub drops the width condition from
+every light source, so the first one wins at any size.
+-->
 <picture>
+  <source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/hero-mobile-light.svg">
   <source media="(max-width: 600px)" srcset="./assets/hero-mobile-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
   <img alt="A voxel desk on a floating island. An old computer writes code by itself and projects a rotating cube. antoinerg05, full-stack developer, building with agents." src="./assets/hero-dark.svg" width="100%">
 </picture>
 
@@ -12,9 +17,9 @@ I build products from the database to the last pixel, with several coding agents
 
 <a href="https://github.com/karibew/Playright">
 <picture>
+  <source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="./assets/playright-light.svg">
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/playright-mobile-light.svg">
   <source media="(max-width: 600px)" srcset="./assets/playright-mobile-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/playright-light.svg">
   <img alt="Memory for 15 browser sessions, one block per 50 MB. Playwright: about 7,800 MB. PlayRight: 348.3 MB, 22 times less." src="./assets/playright-dark.svg" width="100%">
 </picture>
 </a>
@@ -24,9 +29,9 @@ Run fifteen agents and you get fifteen browsers. **[PlayRight](https://github.co
 ### The last year, as a city
 
 <picture>
+  <source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/antoinerg05/antoinerg05/city/city-light.svg">
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/antoinerg05/antoinerg05/city/city-mobile-light.svg">
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/antoinerg05/antoinerg05/city/city-mobile-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/antoinerg05/antoinerg05/city/city-light.svg">
   <img alt="My contribution graph as a voxel city: one building per day, taller on busier days." src="https://raw.githubusercontent.com/antoinerg05/antoinerg05/city/city-dark.svg" width="100%">
 </picture>
 
